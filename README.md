@@ -1,2 +1,0 @@
-# minerallerin-gorevleri
-
